@@ -25,3 +25,15 @@ const person = {
 console.log(person.education.university.degree);
 console.log(person?.education?.university?.cgpa); //optional chaining
 //fully understand nested things
+
+//ex-26 ... dot and bracket notation
+const user = {
+  name: "Sagor",
+  age: 23,
+  "favorite color": "blue",
+};
+console.log(user.name);
+//console.log(user."favorite color"); //it shows error
+console.log(user["favorite color"]);
+
+//ex -27
